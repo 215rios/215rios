@@ -1,6 +1,6 @@
 ## Hi, I'm Isabella 😊👋🏻
 
-I'm majoring in environmental science with a concentration in applied ecology, and I have a minor in information sciences and technology. I'm on track to complete a Professional Science Masters in geospatial technologies.
+I have a Bachelor of Science in environmental science with a concentration in applied ecology, and I have minored in information sciences and technology. I'm on track to complete a Professional Science Masters with a concentration in geospatial technologies.
 
 I’m interested in the connections between earth science, sustainability, and technology, especially finding ways to use geospatial tools and data-driven approaches to support environmental problem-solving. I’ve always loved rocks and minerals, and my geology and ecology classes helped shape how I understand the natural world and our responsibility to protect it.
 
